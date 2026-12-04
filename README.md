@@ -60,7 +60,7 @@ python3 tools/md2map.py notes.md              # writes notes.drawio and notes.vs
 python3 tools/md2map.py notes.md -o out/map   # writes out/map.drawio and out/map.vsdx
 ```
 
-Formatting such as bold, italics and inline code is stripped from node labels. Bullets should use `-` with two spaces of indent per level.
+Formatting such as bold, italics and inline code is stripped from node labels. The file needs a single `#` heading as the root, and bullets should use `-` with two spaces of indent per level.
 
 ## Granola overview workflow (Claude Code)
 
